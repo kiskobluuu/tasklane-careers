@@ -2,7 +2,7 @@
 
 A production-oriented recruiting site designed for GitHub Pages with a private Supabase backend.
 
-The public application is intentionally streamlined to applicant details, experience/availability, and final review. It does not include product reviews, work-sample exercises, affiliate links, or monetized applicant actions.
+The public careers pages offer email applications and a free direct form request, alongside clearly disclosed optional third-party PDF downloads. No payment, download, or advertising interaction is required for consideration. The prior online form implementation and private recruitment backend are retained for maintenance/history; the public apply page now directs visitors to role-specific instructions. Confirm open funded vacancies, jurisdiction eligibility, and provider authorization before deploying or promoting this change.
 
 ## What is included
 - Professional role landing page
