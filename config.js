@@ -5,8 +5,8 @@ window.TASKLANE_CONFIG = {
     legalName: "Task Lane Company",
     website: "https://tasklaneco.com",
     careersSite: "https://careers.tasklaneco.com",
-    careersEmail: "tasklaneco@gmail.com",
-    privacyEmail: "tasklaneco@gmail.com",
+    careersEmail: "careers@tasklaneco.com",
+    privacyEmail: "careers@tasklaneco.com",
     location: "Remote"
   },
   roles: {

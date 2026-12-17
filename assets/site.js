@@ -22,7 +22,7 @@
     document.title=`${role.title} | Task Lane Company`;
     set("#roleTitle",role.title);set("#roleSummary",role.summary);set("#roleLocation",role.location);set("#roleType",role.type);set("#roleCompensation",role.compensation);set("#roleSchedule",role.schedule);
     list("#responsibilities",role.responsibilities);list("#qualifications",role.qualifications);list("#niceToHave",role.niceToHave);
-    // Application options are now provided directly on each role page.
+    document.querySelectorAll("[data-apply-link]").forEach(a=>a.href=`../apply.html?role=${encodeURIComponent(role.slug)}`);
   }
 
   document.querySelectorAll("[data-company-legal]").forEach(e=>e.textContent=c.company?.legalName||"");
